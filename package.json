@@ -1,0 +1,14 @@
+{
+  "name": "project-testing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "type": "module",
+  "devDependencies": {
+    "@babel/preset-env": "^7.29.17"
+  }
+}
